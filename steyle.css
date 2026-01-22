@@ -1,0 +1,103 @@
+/* h1{
+color: #0b0303;
+background-color: aqua;
+text-align: center;
+font-size: 50px;
+border-radius: 20px;
+border: 3px solid black;
+sold dashed dotted
+} */
+.item {
+    color: #0b0303;
+    background-color: rgb(35, 45, 45);
+    text-align: center;
+    font-size: 50px;
+    border-radius: 20px;
+    border: 3px solid black;
+}
+
+.info {
+    color: #0b0303;
+    background-color: rgb(85, 24, 215);
+    text-align: center;
+    font-size: 50px;
+    border-radius: 20px;
+    border: 3px solid black;
+}
+
+h4 {
+    color: blue;
+    text-align: center;
+}
+
+mark {
+    text-align: center;
+    background-color: rgb(212, 248, 11);
+}
+
+h3 {
+    background-color: rgb(5, 204, 235);
+    text-align: center;
+}
+
+.jss {
+    background-color: black;
+    color: aliceblue;
+}
+
+h1 {
+    color: #fffefe;
+    background-color: red;
+    text-align: center;
+}
+
+.qss {
+    border-radius: 20px;
+}
+
+.ass {
+    color: #fffefe;
+    background-color: black;
+    border-radius: 10px;
+}
+
+.zss {
+    background-color: red;
+    color: #fffefe;
+    border-radius: 10px;
+}
+
+.rss {
+    color: #fffefe;
+    background-color: lawngreen;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+p {
+    color: aqua;
+}
+
+.aqq {
+    background-color: #0b0303;
+
+}
+
+.uuu {
+    background-color: blue;
+}
+
+.iii {
+    background-color: rgb(242, 165, 66);
+    width: 100px;
+    height: 250px;
+}
+.center-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+}
